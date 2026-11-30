@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "refresh_hours": 6,
   "groups": [
     { "id": "hk", "name": "香港", "mode": "auto" },
@@ -7,7 +7,7 @@
   ],
   "nodes": [
     { "id": "hk-1", "name": "香港-1", "group": "hk", "region": "HK", "priority": 1, "type": "own" },
-    { "id": "hk-2", "name": "香港-2", "group": "hk", "region": "HK", "priority": 2, "type": "own" },
+    { "id": "hk-2", "name": "香港-备用", "group": "hk", "region": "HK", "priority": 2, "type": "own" },
     { "id": "jp-1", "name": "日本-1", "group": "jp", "region": "JP", "priority": 1, "type": "own" }
   ]
 }
