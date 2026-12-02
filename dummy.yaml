@@ -3,9 +3,9 @@ mode: rule
 proxies:
   - name: demo
     type: ss
-    server: example.com
-    port: 8388
+    server: 156.231.141.44
+    port: 29454
     cipher: chacha20-ietf-poly1305
-    password: "demo"
+    password: "Oa2XsciKvSVbz3Qrp8IzYeRSALq8GYYXoRCru7lKZXkl"
 rules:
   - MATCH,DIRECT
