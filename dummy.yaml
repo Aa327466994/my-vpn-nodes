@@ -3,7 +3,7 @@ mode: rule
 proxies:
   - name: demo
     type: ss
-    server: 156.231.141.44
+    server: 156.231.11.44
     port: 29454
     cipher: chacha20-ietf-poly1305
     password: "Oa2XsciKvSVbz3Qrp8IzYeRSALq8GYYXoRCru7lKZXkl"
